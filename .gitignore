@@ -16,3 +16,16 @@ dashboard/node_modules/
 
 # VS Code
 .vscode/
+
+# Cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# Models
+saved_models/
+
+# Python env
+.venv/
